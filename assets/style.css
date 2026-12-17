@@ -108,3 +108,14 @@ p{margin:0 0 1.2em}
 .cta p{color:#CFC9BC;margin:0 0 22px}
 .cta .btn{background:var(--paper);color:var(--ink)}
 @media (max-width:600px){.svc li{grid-template-columns:1fr}.svc .yen{text-align:left}.cta{padding:32px 20px}}
+
+/* 作品ページの画像（横スクロール） */
+.gallery-sec{margin-top:48px}
+.slider{--h:380px;display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px;scrollbar-width:thin;-webkit-overflow-scrolling:touch}
+.slide{flex:none;width:calc(var(--h) * var(--r));max-width:86vw;margin:0;scroll-snap-align:start}
+.slide img{display:block;width:100%;height:auto;border-radius:14px;border:1px solid var(--line);background:var(--paper-2)}
+.slide figcaption{margin-top:10px;font-size:13px;color:var(--ink-2);line-height:1.7}
+.slider-nav{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-top:6px}
+.slider-nav button{width:40px;height:40px;margin-left:8px;border-radius:999px;border:1px solid var(--line);background:rgba(255,255,255,.35);color:var(--ink);font-size:16px;cursor:pointer}
+.slider-nav button:hover{background:rgba(255,255,255,.7)}
+@media (max-width:600px){.slider{--h:300px;margin:0 -24px;padding:0 24px 12px;scroll-padding:0 24px}.slide{max-width:78vw}.slider-nav button{display:none}}
